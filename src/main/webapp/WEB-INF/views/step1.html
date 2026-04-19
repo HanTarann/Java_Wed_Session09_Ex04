@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký - Bước 1</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light p-5">
+<div class="container card shadow p-4" style="max-width: 500px;">
+  <h3 class="text-danger">RikkeiMall - Bước 1</h3>
+  <p>Thông tin cá nhân</p>
+  <form th:action="@{/register/step1}" th:object="${regInfo}" method="post">
+    <div class="form-group">
+      <label>Họ và tên:</label>
+      <input type="text" th:field="*{fullname}" class="form-control" required>
+    </div>
+    <div class="form-group">
+      <label>Email:</label>
+      <input type="email" th:field="*{email}" class="form-control" required>
+    </div>
+    <button type="submit" class="btn btn-primary btn-block">Tiếp theo</button>
+  </form>
+</div>
+</body>
+</html>

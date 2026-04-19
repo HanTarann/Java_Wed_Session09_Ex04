@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký - Bước 3</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light p-5">
+<div class="container card shadow p-4" style="max-width: 500px;">
+  <h3 class="text-danger">RikkeiMall - Bước 3</h3>
+  <p>Xác nhận thông tin</p>
+  <ul th:object="${regInfo}">
+    <li>Họ tên: <b th:text="*{fullname}"></b></li>
+    <li>Shop: <b th:text="*{shopName}"></b></li>
+  </ul>
+  <form th:action="@{/register/finish}" method="post">
+    <button type="submit" class="btn btn-success btn-block">Hoàn tất đăng ký</button>
+  </form>
+</div>
+</body>
+</html>
